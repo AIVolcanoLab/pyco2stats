@@ -1,7 +1,7 @@
 Interactive web app
 ============
 
-The link to the interactive web app, based on the pyco2stats library, is available `here <https://eca48feb-d828-4cbe-9d0b-e0ff8a7daff2.plotly.app/>`
+The link to the interactive web app, based on the pyco2stats library, is available `here <https://eca48feb-d828-4cbe-9d0b-e0ff8a7daff2.plotly.app/>`_.
 
 ATTENTION! A couple of quick tips before you get started:
 
