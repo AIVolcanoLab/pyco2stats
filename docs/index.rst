@@ -13,3 +13,4 @@ In this documentation you will find:
    installation
    notebooks
    modules
+   Webapp
